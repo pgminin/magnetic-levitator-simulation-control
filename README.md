@@ -373,7 +373,7 @@ This project demonstrates how AI can accelerate educational software development
 
 ## 📞 Contact
 
-**Project Link**: [https://github.com/yourusername/magnetic-levitator](https://github.com/yourusername/magnetic-levitator)
+**Project Link**: [https://github.com/yourusername/magnetic-levitator](https://github.com/pgminin/magnetic-levitator-simulation-control/)
 
 ---
 
